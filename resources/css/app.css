@@ -1,0 +1,51 @@
+
+/* GENERAL BODY */
+body {
+    @apply bg-gray-100 text-gray-900 font-sans;
+}
+
+/* NAVBAR */
+.navbar {
+    @apply border-b border-gray-300;
+}
+
+/* HERO */
+.hero {
+    @apply py-16;
+}
+
+.hero h1 {
+    @apply text-4xl lg:text-5xl font-bold leading-tight;
+}
+
+.hero p {
+    @apply text-gray-600 max-w-lg text-lg leading-relaxed;
+}
+
+/* BUTTONS */
+.btn-primary {
+    @apply bg-blue-700 text-white font-semibold rounded hover:bg-blue-900 px-6 py-3 transition;
+}
+
+.btn-outline-secondary {
+    @apply border border-gray-400 text-gray-700 rounded hover:bg-gray-200 px-6 py-3 transition;
+}
+
+/* FEATURE CARDS */
+.feature-card {
+    @apply border border-gray-300 rounded-lg bg-white p-5 flex flex-col justify-between h-full shadow-sm;
+}
+
+.feature-card h6 {
+    @apply font-semibold mb-2;
+}
+
+/* SECTION TITLES */
+.section-title {
+    @apply font-semibold mb-5 text-lg;
+}
+
+/* FOOTER */
+footer {
+    @apply border-t border-gray-300 py-6 text-center text-gray-600;
+}
